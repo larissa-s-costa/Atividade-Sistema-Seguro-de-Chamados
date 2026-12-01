@@ -1,0 +1,15 @@
+TESTE AUTOMATIZADO DO BANCO — SISTEMA SEGURO DE CHAMADOS
+
+1. Inicie o Apache e o MySQL pelo painel do XAMPP.
+2. Confira se o banco sistema_chamados foi criado e se as tabelas users e tickets existem (execute database/schema.sql no phpMyAdmin, caso ainda não tenha feito).
+3. Copie a pasta do projeto para C:\xampp\htdocs\ (se ainda não estiver lá).
+4. Abra o CMD e execute:
+   cd C:\xampp\htdocs\sistema_chamados
+   C:\xampp\php\php.exe testes\teste_integracao_db.php
+   (Se o nome/local da pasta for diferente, ajuste o caminho.)
+5. Leia o relatório PASS/FAIL que aparecer no terminal.
+
+O teste usa registros temporários em uma transação e tenta desfazer todas as alterações ao final. Ele não substitui uma avaliação completa das telas, sessões, permissões, CSRF e fluxos pelo navegador. Não execute em banco de produção.
+
+
+VALIDACAO: A execução do script foi confirmada como bem-sucedida pelo usuário no XAMPP. O projeto e TESTES.md registram esse resultado e delimitam o escopo dos testes.
